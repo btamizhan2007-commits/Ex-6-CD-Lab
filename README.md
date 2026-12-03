@@ -1,6 +1,7 @@
-<img width="1672" height="941" alt="ex_6" src="https://github.com/user-attachments/assets/0a9d717f-b20a-4239-b2b0-75127efd774c" /># Ex-6-IMPLEMENTATION-OF-THE-BACK-END-OF-THE-COMPILER-
+# Ex-6-IMPLEMENTATION-OF-THE-BACK-END-OF-THE-COMPILER-
 IMPLEMENTATION OF THE BACK END OF THE COMPILER 
 # Date : 25/11/2026
+# ref no 212225230283
 # Aim :
 To write a program to implement the back end of the compiler.
 # ALGORITHM
