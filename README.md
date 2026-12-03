@@ -1,4 +1,4 @@
-# Ex-6-IMPLEMENTATION-OF-THE-BACK-END-OF-THE-COMPILER-
+<img width="1672" height="941" alt="ex_6" src="https://github.com/user-attachments/assets/0a9d717f-b20a-4239-b2b0-75127efd774c" /># Ex-6-IMPLEMENTATION-OF-THE-BACK-END-OF-THE-COMPILER-
 IMPLEMENTATION OF THE BACK END OF THE COMPILER 
 # Date : 25/11/2026
 # Aim :
@@ -72,10 +72,13 @@ int main() {
 }
 ```
 exp_0283:
+```
 t1 = a + b
 t2 = t1 - c
+```
 # OUTPUT:
-![Uploading ex_6.png…]()
+
+<img width="1672" height="941" alt="exp_0283 Console Output" src="https://github.com/user-attachments/assets/69faabb5-9336-4ada-81ef-2e592b33f461" />
 
 # Result
 The back end of the compiler is implemented successfully, and the output is verified.
